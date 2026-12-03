@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project investigates customer churn within the telecommunications industry using supervised machine learning. Logistic Regression and Random Forest are developed and compared to predict whether a customer is likely to leave the company.
+In this project, we explore the topic of customer churn using supervised machine learning algorithms, specifically in the telecom industry. The purpose of the study was to predict the probability that a customer will leave a particular company, utilizing two algorithms, namely Logistic Regression and Random Forest.
 
 ## Dataset
 
