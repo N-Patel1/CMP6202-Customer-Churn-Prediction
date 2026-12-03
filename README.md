@@ -47,4 +47,4 @@ The original Random Forest achieved the highest test accuracy of 95.79% and an F
 
 ## AI Assistance
 
-ChatGPT was used to assist with Python code generation, debugging and code documentation
+ChatGPT was used to assist with some Python code i was unsure about, debugging and code documentation
